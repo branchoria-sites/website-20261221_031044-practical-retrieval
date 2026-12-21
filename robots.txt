@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261221_031044-practical-retrieval/sitemap.xml
+Sitemap: http://personal-rag.branchoria.com/sitemap.xml
