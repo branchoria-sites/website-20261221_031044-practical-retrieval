@@ -1,0 +1,14 @@
+sidebar_generated:
+- title: Practical Retrieval Augmented Generation...
+  title_full: How to Build a Trustworthy RAG Search Over Personal Files
+  url: /practical-retrieval-augmented-generation/
+  children:
+  - title: Hybrid Search
+    title_full: Why Keyword and Vector Search Beat Embeddings for Personal Files | Personal RAG
+    url: /why-keyword-and-vector-search-beat/
+  - title: Private RAG
+    title_full: Can Local RAG Keep Your Personal Documents Private? | Personal RAG
+    url: /private-rag/
+  - title: All Topics
+    title_full: Practical Retrieval Augmented Generation (RAG) For Personal... All Topics | Personal RAG
+    url: /practical-retrieval-augmented-generation-rag-for-personal/contents/

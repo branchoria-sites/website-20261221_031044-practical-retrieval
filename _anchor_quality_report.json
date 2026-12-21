@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "links_scanned": 26,
+  "unreadable_destination_total": 9,
+  "links": [
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://www.databricks.com/blog/rag-workflow",
+      "target": "https://www.databricks.com/blog/rag-workflow",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/02/04/common-retrieval-augmented-generation-rag-techniques-explained/",
+      "target": "https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/02/04/common-retrieval-augmented-generation-rag-techniques-explained/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://codelabs.developers.google.com/codelabs/production-ready-ai-with-gc/7-advanced-agent-capabilities/building-agents-with-retrieval-augmented-generation",
+      "target": "https://codelabs.developers.google.com/codelabs/production-ready-ai-with-gc/7-advanced-agent-capabilities/building-agents-with-retrieval-augmented-generation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag/",
+      "target": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://atos.net/wp-content/uploads/2024/08/atos-retrieval-augmented-generation-ai-whitepaper.pdf",
+      "target": "https://atos.net/wp-content/uploads/2024/08/atos-retrieval-augmented-generation-ai-whitepaper.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://medium.com/@yashu120322/building-a-personal-ai-research-assistant-using-retrieval-augmented-generation-rag-778df94d8acc",
+      "target": "https://medium.com/@yashu120322/building-a-personal-ai-research-assistant-using-retrieval-augmented-generation-rag-778df94d8acc",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://en.wikipedia.org/wiki/Generative\\_AI",
+      "target": "https://en.wikipedia.org/wiki/Generative_AI",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://en.wikipedia.org/wiki/Hallucination\\_%28artificial\\_intelligence%29",
+      "target": "https://en.wikipedia.org/wiki/Hallucination_%28artificial_intelligence%29",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://en.wikipedia.org/wiki/AI\\_agent",
+      "target": "https://en.wikipedia.org/wiki/AI_agent",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://www.researchgate.net/publication/392313155\\_Retrieval-Augmented\\_Generation\\_RAG",
+      "target": "https://www.researchgate.net/publication/392313155_Retrieval-Augmented_Generation_RAG",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363.md",
+      "anchor": "https://www.researchgate.net/publication/397462545\\_Retrieval-Augmented\\_Generation\\_A\\_Survey\\_of\\_Methodologies\\_Techniques\\_Applications\\_and\\_Future\\_Directions",
+      "target": "https://www.researchgate.net/publication/397462545_Retrieval-Augmented_Generation_A_Survey_of_Methodologies_Techniques_Applications_and_Future_Directions",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+      "anchor": "https://www.databricks.com/blog/vector-search",
+      "target": "https://www.databricks.com/blog/vector-search",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+      "anchor": "https://theaidatabaseblog.com/learn/vector-search-vs-keyword-search/",
+      "target": "https://theaidatabaseblog.com/learn/vector-search-vs-keyword-search/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+      "anchor": "https://fast.io/resources/vector-search-vs-keyword-search/",
+      "target": "https://fast.io/resources/vector-search-vs-keyword-search/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+      "anchor": "https://asoasis.tech/articles/2026-04-18-0853-vector-search-vs-keyword-search-comparison/",
+      "target": "https://asoasis.tech/articles/2026-04-18-0853-vector-search-vs-keyword-search-comparison/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+      "anchor": "https://www.thoughtspot.com/glossary/vector-search-vs-keyword-search",
+      "target": "https://www.thoughtspot.com/glossary/vector-search-vs-keyword-search",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+      "anchor": "https://www.netguru.com/blog/semantic-search-vector-search-explained",
+      "target": "https://www.netguru.com/blog/semantic-search-vector-search-explained",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+      "anchor": "https://wizzy.ai/blog/keyword-search-vs-vector-search/",
+      "target": "https://wizzy.ai/blog/keyword-search-vs-vector-search/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+      "anchor": "https://learn.microsoft.com/en-us/azure/documentdb/full-text-search-hybrid",
+      "target": "https://learn.microsoft.com/en-us/azure/documentdb/full-text-search-hybrid",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3.md",
+      "anchor": "https://www.mdpi.com/2076-3417/16/21/11039",
+      "target": "https://www.mdpi.com/2076-3417/16/21/11039",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3.md",
+      "anchor": "https://www.kore.ai/blog/rag-data-privacy-attack-methods-safe-prompts",
+      "target": "https://www.kore.ai/blog/rag-data-privacy-attack-methods-safe-prompts",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3.md",
+      "anchor": "https://insights.terabox.com/hub/how-to-secure-rag-pipelines-against-modern-privacy-and-security-risks",
+      "target": "https://insights.terabox.com/hub/how-to-secure-rag-pipelines-against-modern-privacy-and-security-risks",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3.md",
+      "anchor": "https://everydayonai.com/rag-prompt-injection",
+      "target": "https://everydayonai.com/rag-prompt-injection",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3.md",
+      "anchor": "https://www.lasso.security/blog/rag-security",
+      "target": "https://www.lasso.security/blog/rag-security",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3.md",
+      "anchor": "https://standarity.com/blog/rag-security-risks",
+      "target": "https://standarity.com/blog/rag-security-risks",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3.md",
+      "anchor": "https://en.wikipedia.org/wiki/Large\\_language\\_model",
+      "target": "https://en.wikipedia.org/wiki/Large_language_model",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "l1-20261220-i-practical-ai-rag",
+  "pages_read": 4,
+  "status": "measured"
+}

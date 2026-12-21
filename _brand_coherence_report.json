@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Personal RAG",
+ "brand_tokens_searched": [
+  "personal",
+  "rag"
+ ],
+ "full_phrase_match_count": 2,
+ "generated_at": "2026-12-21T03:09:25",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...-generation/' | relative_url }}\" title=\"personal rag\"> <div class=\"ct-node-thumb\">...\"; pages/Practical_retrieval-augmented_gene_e02363.md: \"...}}\" alt=\"pragmatic build key stages for personal rag\" data-theme-src-dark=\"{{ \"/assets/image...\"",
+ "page_sources_scanned": 5,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 3,
+ "verdict": "coherent",
+ "warning": false
+}

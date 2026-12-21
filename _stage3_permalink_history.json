@@ -1,0 +1,23 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Practical_retrieval-augmented_gene_e02363": {
+      "permalink": "/practical-retrieval-augmented-generation/",
+      "title": "How to Build a Trustworthy RAG Search Over Personal Files"
+    },
+    "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410": {
+      "permalink": "/why-keyword-and-vector-search-beat/",
+      "title": "Why Keyword and Vector Search Beat Embeddings for Personal Files"
+    },
+    "Practical_retrieval-augmented_gene_e02363_index": {
+      "permalink": "/practical-retrieval-augmented-generation-rag-for-personal/contents/",
+      "title": "Practical Retrieval Augmented Generation (RAG) For Personal... All Topics"
+    },
+    "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3": {
+      "permalink": "/private-rag/",
+      "title": "Can Local RAG Keep Your Personal Documents Private?"
+    }
+  },
+  "records": []
+}

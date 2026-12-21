@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l1-20261220-i-practical-ai-rag",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Personal RAG",
+    "canonical_url": "",
+    "description": "Practical guides on Personal RAG, organized for fast browsing and comparison.",
+    "primary_focus_id": "ai",
+    "focus_ids": [
+      "ai",
+      "technology"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-17ce5c63bf31eb292326",
+  "previous_release_id": "",
+  "generated_at": "2026-12-21T03:09:10Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "l1-20261220-i-practical-ai-rag:page:90d6c477209073a551924db6",
+      "logical_id": "practical-retrieval-augmented-gene-e02363",
+      "identity_source": "article_manifest",
+      "canonical_url": "/practical-retrieval-augmented-generation/",
+      "title": "How to Build a Trustworthy RAG Search Over Personal Files",
+      "summary": "Practical retrieval-augmented generation (RAG) for personal document search is a local-first pipeline that turns your files into searchable chunks, retrieves relevant passages, and asks a large language model (LLM) to answer using those passages as evidence.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "practical-retrieval-augmented-generation-for-perso"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:c513091f73b7578e13392dad3ce5ab0de92d5c9e4c62c25dc09866acf3a72a44",
+      "reconciliation_fingerprint": "sha256:085f25e0919e8a8a837469bc12211793bc5a3050f9cdf6834e5423b0578efe68",
+      "updated_at": "2026-12-21T03:09:00Z"
+    },
+    {
+      "id": "l1-20261220-i-practical-ai-rag:page:80cb52fa5a2f74fa316ee183",
+      "logical_id": "practical-retrieval-augmented-gene-e02363-hybrid-personal-search-8aa410",
+      "identity_source": "article_manifest",
+      "canonical_url": "/why-keyword-and-vector-search-beat/",
+      "title": "Hybrid Search",
+      "summary": "Combining keyword and embedding retrieval finds both exact invoice numbers and paraphrased questions.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-i-practical-ai-rag:page:90d6c477209073a551924db6"
+      },
+      "tags": [
+        "practical-retrieval-augmented-generation-for-perso",
+        "hybrid-search"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:32a5588b52274eb61b81ab8eb8331b112cd86edd3fc57884b70ea85a01d44809",
+      "reconciliation_fingerprint": "sha256:d05eb1483d7550ffafcac9eac1950b9cb104934ad42bc71a726e0749aba792f9",
+      "updated_at": "2026-12-21T03:09:08Z"
+    },
+    {
+      "id": "l1-20261220-i-practical-ai-rag:page:b3df174222fd7f25dbd96e22",
+      "logical_id": "practical-retrieval-augmented-gene-e02363:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/practical-retrieval-augmented-generation-rag-for-personal/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Practical Retrieval Augmented Generation (RAG) For Personal..., covering Hybrid Search and Private RAG.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-i-practical-ai-rag:page:90d6c477209073a551924db6"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:5c2cf77f2e38ea8d8ea89a0ca4d75a034e7de8503093b7f850bb299b7701f444",
+      "reconciliation_fingerprint": "sha256:dc90baafc2040e5c74750c72935ac157f9d18000b5f93f7c6da289bacf55cecc",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "l1-20261220-i-practical-ai-rag:page:6cebe747be1dc7c686b9a597",
+      "logical_id": "practical-retrieval-augmented-gene-e02363-local-rag-privacy-7743b3",
+      "identity_source": "article_manifest",
+      "canonical_url": "/private-rag/",
+      "title": "Private RAG",
+      "summary": "Local processing reduces exposure, but the index, backups and any API fallback still need a clear privacy and security plan.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-i-practical-ai-rag:page:90d6c477209073a551924db6"
+      },
+      "tags": [
+        "practical-retrieval-augmented-generation-for-perso",
+        "private-rag"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:d039c6a48b41150193b101467927cb6a5155d0b8fa8763640f40b7c726f0bb6e",
+      "reconciliation_fingerprint": "sha256:fa28ea6d7a15c6900cce0b85f33c95921480bb41c8a334d2b7a77888d45d86b2",
+      "updated_at": "2026-12-21T03:09:04Z"
+    }
+  ]
+}

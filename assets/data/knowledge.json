@@ -1,0 +1,374 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 3,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/practical-retrieval-augmented-generation/",
+   "title": "How to Build a Trustworthy RAG Search Over Personal Files",
+   "description": "Practical retrieval-augmented generation (RAG) for personal document search is a local-first pipeline that turns your files into searchable chunks, retrieves...",
+   "word_count": 1886,
+   "section_count": 12,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Start with a messy collection, not a model"
+    },
+    {
+     "level": 2,
+     "text": "Chunking: overlap is a trade-off, not a magic setting"
+    },
+    {
+     "level": 2,
+     "text": "Embeddings and vector stores: local-first choices and what they cost"
+    },
+    {
+     "level": 2,
+     "text": "Hybrid search wins when names, dates and codes matter"
+    },
+    {
+     "level": 2,
+     "text": "Ground answers in citations and make refusal easy"
+    },
+    {
+     "level": 2,
+     "text": "Evaluation: build a small golden set before tuning"
+    },
+    {
+     "level": 2,
+     "text": "Privacy and security: the threat model starts with your own files"
+    },
+    {
+     "level": 2,
+     "text": "Hardware and cost: where local stops being cheap"
+    },
+    {
+     "level": 2,
+     "text": "Open-source and local options: compare on workflow, not slogans"
+    },
+    {
+     "level": 2,
+     "text": "A pragmatic build sequence"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 98,
+    "inference": 1,
+    "speculation": 2,
+    "reported_fact": 3
+   }
+  },
+  {
+   "url": "/why-keyword-and-vector-search-beat/",
+   "title": "Why Keyword and Vector Search Beat Embeddings for Personal Files",
+   "description": "Combining keyword and embedding retrieval finds both exact invoice numbers and paraphrased questions.",
+   "word_count": 1598,
+   "section_count": 5,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "When exact names beat embedding similarity"
+    },
+    {
+     "level": 2,
+     "text": "Merging ranked results without losing precision"
+    },
+    {
+     "level": 2,
+     "text": "Testing hybrid retrieval on a personal corpus"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 65,
+    "inference": 4,
+    "reported_fact": 3
+   }
+  },
+  {
+   "url": "/private-rag/",
+   "title": "Can Local RAG Keep Your Personal Documents Private?",
+   "description": "Local processing reduces exposure, but the index, backups and any API fallback still need a clear privacy and security plan.",
+   "word_count": 1479,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Where a local index still leaks"
+    },
+    {
+     "level": 2,
+     "text": "When your \"local\" assistant quietly calls an API"
+    },
+    {
+     "level": 2,
+     "text": "Prompt injection arrives through the documents, not the chat box"
+    },
+    {
+     "level": 2,
+     "text": "What actually reduces the exposure"
+    },
+    {
+     "level": 2,
+     "text": "What the evidence shows and what it does not"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 50,
+    "inference": 8,
+    "speculation": 2,
+    "reported_fact": 3
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/practical-retrieval-augmented-generation/",
+   "text": "RAG combines retrieval with generation, and that basic architecture is well established .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/practical-retrieval-augmented-generation/",
+   "text": "A common personal project pattern is a research assistant over notes and PDFs, but the useful part is the ingestion and retrieval layer rather than the chat interface .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/practical-retrieval-augmented-generation/",
+   "text": "Good RAG workflows treat ingestion as a first-class stage, not a one-off script .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/practical-retrieval-augmented-generation/",
+   "text": "Microsoft’s overview of common RAG techniques places retrieval design at the centre of the pipeline rather than treating it as a generic add-on .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/practical-retrieval-augmented-generation/",
+   "text": "RAG can reduce hallucination by supplying evidence, but it does not eliminate it; models can still misread, overgeneralise or blend passages .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/practical-retrieval-augmented-generation/",
+   "text": "Agentic workflows can add planning and tool use, but they are not required for basic personal search and they add failure modes .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/practical-retrieval-augmented-generation/",
+   "text": "Vendor demos and architecture diagrams show what a system can look like; they do not show that it works on your files .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-keyword-and-vector-search-beat/",
+   "text": "Comparison guides consistently frame the choice in those terms, contrasting literal-term precision with semantic recall .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-keyword-and-vector-search-beat/",
+   "text": "In a retrieval-augmented generation (RAG) system the retrieved chunks become evidence for the answer, so a retrieval miss is often invisible in the final output .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-keyword-and-vector-search-beat/",
+   "text": "BM25 (Best Matching 25, a lexical ranking function) works on term overlap and rewards rare matching terms; dense vector search embeds chunks and queries and ranks them by proximity in a vector space .",
+   "modality": "statement",
+   "markers": [
+    1,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-keyword-and-vector-search-beat/",
+   "text": "A Microsoft Learn guide describes hybrid search simply as combining BM25 and vector retrieval .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-keyword-and-vector-search-beat/",
+   "text": "Semantic-search explainers make the same general distinction between lexical matching and discovery by meaning .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-keyword-and-vector-search-beat/",
+   "text": "Comparison pages aimed at document teams and general readers describe the trade-off as workload-dependent and recommend matching the method to the query type .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-keyword-and-vector-search-beat/",
+   "text": "Hybrid guides describe reranking as a later-stage refinement rather than a substitute for retrieval .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/why-keyword-and-vector-search-beat/",
+   "text": "Several accessible comparison guides are published by search vendors or consultancies, so their descriptions of hybrid retrieval are useful for orientation but do not prove that a particular merge works on your documents .",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    4,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/private-rag/",
+   "text": "Peer-reviewed work has begun evaluating indirect prompt injection defences specifically for locally deployed RAG assistants, but nothing in it suggests the problem is solved .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/private-rag/",
+   "text": "Embeddings are sometimes treated as a harmless transformation, but security write-ups on RAG specifically flag embedding inversion — the reconstruction of approximate source text from stored vectors — alongside indirect prompt injection and personal-data leakage .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/private-rag/",
+   "text": "Vendor overviews of RAG security treat data leakage and provider exposure as first-order risks rather than edge cases .",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/private-rag/",
+   "text": "Peer-reviewed work describes this as indirect prompt injection and has begun measuring defences for locally deployed RAG assistants across different models and languages .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/private-rag/",
+   "text": "Practitioner guides set out examples and defence lists , and security-vendor overviews list indirect prompt injection alongside inversion attacks and personal-data leakage .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/private-rag/",
+   "text": "A system prompt telling the model to ignore malicious instructions is not a control, because the instruction it is told to ignore arrives in the same context window as the instruction telling it to ignore it .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/private-rag/",
+   "text": "The strongest available evidence on this branch is a peer-reviewed cross-model, cross-lingual evaluation of indirect prompt injection defences in locally deployed RAG assistants .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/private-rag/",
+   "text": "Most other material — taxonomies of RAG risks, lists of mitigations, claims about \"safe prompts\" — comes from security vendors and practitioner blogs .",
+   "modality": "inference",
+   "markers": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "refs": []
+  }
+ ]
+}

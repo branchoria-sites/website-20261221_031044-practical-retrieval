@@ -1,0 +1,54 @@
+{
+ "nodes": [
+  {
+   "id": "/practical-retrieval-augmented-generation/",
+   "label": "How to Build a Trustworthy RAG Search Over Personal Files",
+   "kind": "page",
+   "words": 1886
+  },
+  {
+   "id": "/why-keyword-and-vector-search-beat/",
+   "label": "Why Keyword and Vector Search Beat Embeddings for Personal Files",
+   "kind": "page",
+   "words": 1598
+  },
+  {
+   "id": "/private-rag/",
+   "label": "Can Local RAG Keep Your Personal Documents Private?",
+   "kind": "page",
+   "words": 1479
+  }
+ ],
+ "edges": [
+  {
+   "source": "/practical-retrieval-augmented-generation/",
+   "target": "/private-rag/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/practical-retrieval-augmented-generation/",
+   "target": "/why-keyword-and-vector-search-beat/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-keyword-and-vector-search-beat/",
+   "target": "/practical-retrieval-augmented-generation/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/why-keyword-and-vector-search-beat/",
+   "target": "/private-rag/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/private-rag/",
+   "target": "/practical-retrieval-augmented-generation/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/private-rag/",
+   "target": "/why-keyword-and-vector-search-beat/",
+   "kind": "links_to"
+  }
+ ]
+}

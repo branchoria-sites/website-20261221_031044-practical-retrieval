@@ -1,0 +1,329 @@
+{
+  "site_id": "l1-20261220-i-practical-ai-rag",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Practical_retrieval-augmented_gene_e02363.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How to Build a Trustworthy RAG Search Over Personal Files",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 834,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2510,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2655,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Start with a messy collection, not a model",
+            "position": 3638,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Chunking: overlap is a trade-off, not a magic setting",
+            "position": 7199,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Embeddings and vector stores: local-first choices and what they cost",
+            "position": 9006,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Hybrid search wins when names, dates and codes matter",
+            "position": 10317,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Ground answers in citations and make refusal easy",
+            "position": 12742,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Evaluation: build a small golden set before tuning",
+            "position": 15992,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Privacy and security: the threat model starts with your own files",
+            "position": 19058,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Hardware and cost: where local stops being cheap",
+            "position": 20232,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Open-source and local options: compare on workflow, not slogans",
+            "position": 21272,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A pragmatic build sequence",
+            "position": 22316,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 23543,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why Keyword and Vector Search Beat Embeddings for Personal Files",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 530,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4737,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4882,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "When exact names beat embedding similarity",
+            "position": 6787,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Merging ranked results without losing precision",
+            "position": 14901,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Testing hybrid retrieval on a personal corpus",
+            "position": 22237,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 25272,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 8,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Practical_retrieval-augmented_gene_e02363_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Practical Retrieval Augmented Generation (RAG) For Personal... All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Practical Retrieval Augmented Generation (RAG) For Personal...",
+            "position": 83,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Local RAG Keep Your Personal Documents Private?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 618,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 763,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1845,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where a local index still leaks",
+            "position": 4341,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "When your \"local\" assistant quietly calls an API",
+            "position": 7256,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Prompt injection arrives through the documents, not the chat box",
+            "position": 11361,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What actually reduces the exposure",
+            "position": 15750,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the evidence shows and what it does not",
+            "position": 19230,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 24682,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Set of 2 Portable File Organiser Box with Lid Foldable Linen Hanging Home Office",
+            "position": 30418,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Home Office Desktop Organizer, File Sorter Bookshelf with Pen Holder & Bookends",
+            "position": 35330,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Heavy Duty 12 Slots Wooden Paper Organizer Adjustable Shelfs Desk File Storage",
+            "position": 39858,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Expanding File Organiser A4 13 Pockets Document Organiser Paper Storage Case",
+            "position": 45162,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 49242,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

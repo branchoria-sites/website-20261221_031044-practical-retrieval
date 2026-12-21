@@ -1,0 +1,354 @@
+{
+  "generated_at_utc": "2026-12-21T03:09:25.767258Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 4,
+    "visible_pages": 4,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 9,
+    "inline_internal_target_page_count": 3,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 4,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.25,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 9,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 4,
+    "visible_pages_with_related_report_panel": 3,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 75.0,
+    "average_related_report_links_per_visible_page": 2.25,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 29
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363_index",
+        "title": "All Topics",
+        "permalink": "/practical-retrieval-augmented-generation-rag-for-personal/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363_index",
+        "title": "All Topics",
+        "permalink": "/practical-retrieval-augmented-generation-rag-for-personal/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363",
+        "title": "How to Build a Trustworthy RAG Search Over Personal Files",
+        "permalink": "/practical-retrieval-augmented-generation/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "title": "Hybrid Search",
+        "permalink": "/why-keyword-and-vector-search-beat/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "title": "Private RAG",
+        "permalink": "/private-rag/",
+        "inline_inbound_count": 3
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363_index",
+        "title": "All Topics",
+        "permalink": "/practical-retrieval-augmented-generation-rag-for-personal/contents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363",
+        "title": "How to Build a Trustworthy RAG Search Over Personal Files",
+        "permalink": "/practical-retrieval-augmented-generation/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "title": "Hybrid Search",
+        "permalink": "/why-keyword-and-vector-search-beat/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "title": "Private RAG",
+        "permalink": "/private-rag/",
+        "related_panel_inbound_count": 2
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "child"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_index",
+        "type": "child"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "child"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "parent"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "sibling"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "ancestor"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "parent"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "sibling"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "ancestor"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_index",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "parent"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_index",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "ancestor"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_index",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_index",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_index",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "related_report"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "related_report"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "related_report"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "related_report"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "related_report"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "related_report"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_index",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_index",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_index",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363",
+        "to": "Practical_retrieval-augmented_gene_e02363_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "to": "Practical_retrieval-augmented_gene_e02363_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+        "to": "Practical_retrieval-augmented_gene_e02363_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

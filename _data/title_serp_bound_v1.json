@@ -1,0 +1,31 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 4,
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+   "title": "Why Keyword and Vector Search Beat Embeddings for Personal Files",
+   "char_count": 64,
+   "bound": 60,
+   "derived_serp_title": "Why Keyword and Vector Search Beat Embeddings for Personal",
+   "seo_title_set": true
+  },
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Practical_retrieval-augmented_gene_e02363_index",
+   "title": "Practical Retrieval Augmented Generation (RAG) For Personal... All Topics",
+   "char_count": 73,
+   "bound": 60,
+   "derived_serp_title": "Practical Retrieval Augmented Generation (RAG)",
+   "seo_title_set": true
+  }
+ ]
+}

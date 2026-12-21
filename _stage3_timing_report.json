@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "page_count": 3,
+  "total_page_seconds": 37.8754,
+  "average_page_seconds": 12.6251,
+  "phase_totals_seconds": {
+    "media_svg": 30.1228,
+    "monetization": 7.0182,
+    "quality_write": 0.2907,
+    "content_assembly": 0.2402,
+    "internal_links": 0.0993,
+    "content_cleanup_final": 0.0931,
+    "youtube": 0.0092,
+    "content_cleanup_initial": 0.0016,
+    "preparation": 0.0003
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Practical_retrieval-augmented_gene_e02363",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 15.3324,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0338,
+        "content_cleanup_final": 0.0352,
+        "media_svg": 10.6163,
+        "youtube": 0.0036,
+        "content_assembly": 0.081,
+        "monetization": 4.4647,
+        "quality_write": 0.0972
+      }
+    },
+    {
+      "base_name": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.6935,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0288,
+        "content_cleanup_final": 0.0281,
+        "media_svg": 9.8358,
+        "youtube": 0.003,
+        "content_assembly": 0.0819,
+        "monetization": 1.6008,
+        "quality_write": 0.1145
+      }
+    },
+    {
+      "base_name": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 10.8495,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0367,
+        "content_cleanup_final": 0.0298,
+        "media_svg": 9.6707,
+        "youtube": 0.0026,
+        "content_assembly": 0.0773,
+        "monetization": 0.9527,
+        "quality_write": 0.079
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Practical_retrieval-augmented_gene_e02363",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 15.3324,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0338,
+        "content_cleanup_final": 0.0352,
+        "media_svg": 10.6163,
+        "youtube": 0.0036,
+        "content_assembly": 0.081,
+        "monetization": 4.4647,
+        "quality_write": 0.0972
+      }
+    },
+    {
+      "base_name": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.6935,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0288,
+        "content_cleanup_final": 0.0281,
+        "media_svg": 9.8358,
+        "youtube": 0.003,
+        "content_assembly": 0.0819,
+        "monetization": 1.6008,
+        "quality_write": 0.1145
+      }
+    },
+    {
+      "base_name": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 10.8495,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0367,
+        "content_cleanup_final": 0.0298,
+        "media_svg": 9.6707,
+        "youtube": 0.0026,
+        "content_assembly": 0.0773,
+        "monetization": 0.9527,
+        "quality_write": 0.079
+      }
+    }
+  ],
+  "timed_pages": 3,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 3,
+    "reused_pages": 0,
+    "rebuilt_pages": 3,
+    "error_pages": 0,
+    "page_work_wall_seconds": 24.0194,
+    "rebuilt_pages_per_minute": 7.4939,
+    "queued_rebuild_pages_per_minute": 7.4939,
+    "apparent_page_work_speedup": 1.5769,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 30.0,
+    "worker_process_cpu_seconds": 30.0,
+    "worker_thread_cpu_seconds": 30.0,
+    "worker_cpu_to_wall_ratio": 1.249,
+    "page_work_parallel_efficiency": 0.5256,
+    "worker_cpu_per_slot": 0.4163,
+    "youtube_cache_prepare": {
+      "entries": 11,
+      "updated": false,
+      "elapsed_seconds": 0.0008
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 3,
+      "successful_pages": 3,
+      "failed_pages": 0,
+      "worker_summary": {
+        "22928": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 15.3361,
+          "max_worker_seconds": 15.3361,
+          "total_worker_process_cpu_seconds": 10.5625,
+          "total_worker_thread_cpu_seconds": 10.5625,
+          "total_worker_cpu_seconds": 10.5625,
+          "last_base_name": "Practical_retrieval-augmented_gene_e02363"
+        },
+        "42904": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 11.6992,
+          "max_worker_seconds": 11.6992,
+          "total_worker_process_cpu_seconds": 9.75,
+          "total_worker_thread_cpu_seconds": 9.75,
+          "total_worker_cpu_seconds": 9.75,
+          "last_base_name": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3"
+        },
+        "61164": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 10.8527,
+          "max_worker_seconds": 10.8527,
+          "total_worker_process_cpu_seconds": 9.6875,
+          "total_worker_thread_cpu_seconds": 9.6875,
+          "total_worker_cpu_seconds": 9.6875,
+          "last_base_name": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Practical_retrieval-augmented_gene_e02363",
+          "level": 1,
+          "success": true,
+          "worker_pid": 22928,
+          "worker_duration_seconds": 15.3361,
+          "worker_process_cpu_seconds": 10.5625,
+          "worker_thread_cpu_seconds": 10.5625,
+          "total_seconds": 15.3324,
+          "worker_started_at_utc": "2026-12-21T03:08:50.136469Z",
+          "worker_finished_at_utc": "2026-12-21T03:09:05.468914Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+          "level": 2,
+          "success": true,
+          "worker_pid": 42904,
+          "worker_duration_seconds": 11.6992,
+          "worker_process_cpu_seconds": 9.75,
+          "worker_thread_cpu_seconds": 9.75,
+          "total_seconds": 11.6935,
+          "worker_started_at_utc": "2026-12-21T03:08:54.236661Z",
+          "worker_finished_at_utc": "2026-12-21T03:09:05.930177Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+          "level": 2,
+          "success": true,
+          "worker_pid": 61164,
+          "worker_duration_seconds": 10.8527,
+          "worker_process_cpu_seconds": 9.6875,
+          "worker_thread_cpu_seconds": 9.6875,
+          "total_seconds": 10.8495,
+          "worker_started_at_utc": "2026-12-21T03:08:59.001892Z",
+          "worker_finished_at_utc": "2026-12-21T03:09:09.851484Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 30.0,
+      "total_worker_cpu_seconds": 30.0,
+      "worker_process_cpu_seconds": 30.0,
+      "worker_thread_cpu_seconds": 30.0,
+      "total_worker_process_cpu_seconds": 30.0,
+      "total_worker_thread_cpu_seconds": 30.0
+    }
+  }
+}

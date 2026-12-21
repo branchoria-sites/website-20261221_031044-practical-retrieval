@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-21T03:09:25.759708Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Practical_retrieval-augmented_gene_e02363_index",
+      "title": "Practical Retrieval Augmented Generation (RAG) For Personal... All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Practical_retrieval-augmented_gene_e02363",
+      "title": "How to Build a Trustworthy RAG Search Over Personal Files",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "versus",
+        "list_vertical"
+      ],
+      "roles": [
+        "process",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Pragmatic Build Key Stages for Personal RAG",
+        "Hybrid Search vs Dense Embedding Strengths",
+        "RAG Evaluation Signals for Personal Data"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.222,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+      "title": "Why Keyword and Vector Search Beat Embeddings for Personal Files",
+      "infographic_count": 3,
+      "templates": [
+        "tug_of_war",
+        "timeline_history",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "other",
+        "chronology",
+        "summary"
+      ],
+      "titles": [
+        "BM 25 vs Vector Search Capabilities",
+        "Hybrid Retrieval Pipeline Stages",
+        "Testing Personal Archive Retrieval"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+      "title": "Can Local RAG Keep Your Personal Documents Private?",
+      "infographic_count": 3,
+      "templates": [
+        "cards_grid",
+        "timeline_chain",
+        "quadrant"
+      ],
+      "roles": [
+        "summary",
+        "chronology",
+        "comparison"
+      ],
+      "titles": [
+        "Local RAG Data Leak Paths",
+        "Indirect Prompt Injection Mechanism",
+        "Defending Local RAG Deployments"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.286,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

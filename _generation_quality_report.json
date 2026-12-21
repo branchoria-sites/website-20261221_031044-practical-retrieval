@@ -1,0 +1,894 @@
+{
+  "generated_at_utc": "2026-12-21T03:09:25.756696Z",
+  "report_schema_version": 1,
+  "commerce_render_census": {
+    "schema_version": 1,
+    "monetization_available": true,
+    "lanes_configured": {
+      "amazon_further_reading": true,
+      "ebay_marketplace_block": true,
+      "ebay_image_cards": true,
+      "temu_budget_block": false,
+      "etsy_custom_block": false
+    },
+    "any_lane_configured": true,
+    "totals": {
+      "amazon_book_cards": 4,
+      "ebay_listing_cards": 4,
+      "affiliate_search_blocks": 0,
+      "cta_suppressed_blocks": 2
+    },
+    "total_rendered_commerce_units": 8,
+    "total_pages": 3,
+    "status": "ok",
+    "cta_gate": null,
+    "cta_gate_enabled": true,
+    "cta_suppression_reason_counts": {
+      "cta_not_page_intent": 2
+    }
+  },
+  "conclusion_quality": {
+    "schema_version": 3,
+    "records_received": 3,
+    "pages_measured": 3,
+    "pages_missing_metric": 0,
+    "pages_null_metric": 0,
+    "pages_typed_unmeasured": 0,
+    "pages_unextracted": 0,
+    "pages_invalid_metric": 0,
+    "pages_not_a_record": 0,
+    "pages_repeating_introduction": 0,
+    "pages_with_uncertainty_marked": 0,
+    "flags_counted_over": "pages_measured",
+    "pages_uncertainty_unmeasured": 0,
+    "pages_repetition_unmeasured": 0,
+    "median_intro_conclusion_jaccard": 0.051,
+    "repetition_bound": 0.3,
+    "authority": "none \u2014 measurement only; never review/merge/provider authority"
+  },
+  "evidence_table_opportunities": {
+    "schema_version": 1,
+    "records_received": 3,
+    "pages_measured": 3,
+    "pages_not_a_record": 0,
+    "counters_unreadable": 0,
+    "pages_with_candidates": 0,
+    "total_candidate_regions": 0,
+    "top_pages": [],
+    "top_pages_total": 0,
+    "top_pages_truncated": 0,
+    "authority": "none \u2014 measurement only; never review/merge/provider authority"
+  },
+  "source_conflict_handling": {
+    "schema_version": 1,
+    "records_received": 3,
+    "pages_measured": 3,
+    "pages_not_a_record": 0,
+    "counters_unreadable": 0,
+    "pages_with_conflict_signals": 1,
+    "pages_with_unattributed_signals": 1,
+    "total_conflict_signal_sentences": 1,
+    "total_uncertainty_marked_sentences": 0,
+    "total_uncertainty_hedges_outside_conflict_sentences": 0,
+    "total_unattributed_conflict_sentences": 1,
+    "total_attributed_conflict_sentences": 0,
+    "total_sentences_below_floor": 64,
+    "total_conflict_signals_below_floor": 0,
+    "total_markup_spans_removed": 755,
+    "total_markup_chars_removed": 44770,
+    "total_surface_chars_removed": 71605,
+    "total_source_labels_outside_conflict_sentences": 0,
+    "worst_pages": [
+      {
+        "basename": "Practical_retrieval-augmented_gene_e02363",
+        "permalink": "/practical-retrieval-augmented-generation/",
+        "unattributed": 1,
+        "signals": 1
+      }
+    ],
+    "worst_pages_total": 1,
+    "worst_pages_truncated": 0,
+    "authority": "none \u2014 measurement only; never review/merge/provider authority"
+  },
+  "monetisation_density": {
+    "schema_version": 1,
+    "status": "measured_ok",
+    "measured_pages": 3,
+    "total_commercial_units": 4,
+    "unit_definition": "marked_elements",
+    "site_median_density_per_1k": 0.0,
+    "site_relative_prong_status": "unavailable",
+    "site_relative_prong_applied": false,
+    "site_relative_prong_unavailable": true,
+    "site_relative_prong_unavailable_reason": "site_median_zero",
+    "thresholds": {
+      "informational_absolute_floor_per_1k": 8.0,
+      "informational_site_multiple": 4.0,
+      "buyer_backstop_ceiling_per_1k": 24.0,
+      "buyer_site_multiple": 10.0,
+      "min_body_words": 1200,
+      "short_page_units": 2,
+      "evidence": "fleet corpus census 2026-09-17: healthy medians 1.17-1.92 units/1k words, densest healthy page 2.79, unitful pages all >= ~2800 words, pages < 1200 words render zero units; calibrated under the family-summing numerator (one eBay card counted as two marker units) and the markup-token word_count denominator, not recalibrated for marked elements over visible words"
+    },
+    "role_counts": {
+      "informational": 3
+    },
+    "verdict_counts": {
+      "ok": 3
+    },
+    "trust_surface_clause_unavailable": false,
+    "thin_page_clause_not_evaluated": 0,
+    "malformed_numeric_pages": 0,
+    "measurement_counts": {
+      "measured_clear": 3,
+      "unmeasured": 0
+    },
+    "flagged_reasons": {},
+    "flagged_pages": [],
+    "flagged_total": 0,
+    "authority": "none \u2014 measurement and verdict only; never review/merge/provider authority"
+  },
+  "settings": {
+    "enable_page_quality_telemetry": true,
+    "enable_format_sensitive_cleanup": false,
+    "enable_content_list_enhancements": true,
+    "content_list_enhancement_max_blocks": 6,
+    "enable_content_callout_enhancements": true,
+    "content_callout_enhancement_max_blocks": 3,
+    "enable_content_takeaway_enhancement": true,
+    "enable_mojibake_repair": true,
+    "internal_link_scope": "root_branch",
+    "internal_link_max_per_page": 8,
+    "internal_link_max_per_paragraph": 2,
+    "enable_inline_related_reports_panel": true,
+    "related_reports_panel_max_items": 5,
+    "hide_flagged_pages_from_nav": true,
+    "nav_hide_prompt_leak_threshold": 1,
+    "nav_hide_mojibake_threshold": 1,
+    "nav_hide_structured_output_threshold": 1,
+    "quality_report_max_issue_samples": 5
+  },
+  "gates": {
+    "PHX_STAGE3_BUYER_GUIDE_CRITERIA_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "env_flag_truthy_set",
+      "decision_bound": "import_time"
+    },
+    "PHX_STAGE3_CITATION_RELEVANCE_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "disable_trio",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_CLAIM_COVERAGE_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "disable_trio",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_DATE_CLAIM_GATE": {
+      "raw": "",
+      "set": false,
+      "active": false,
+      "rule": "disable_trio_default_off",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_ENDNOTE_DATE_CONFLICT_GATE": {
+      "raw": "",
+      "set": false,
+      "active": false,
+      "rule": "disable_trio_default_off",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_ENTITY_CONSISTENCY_GATE": {
+      "raw": "",
+      "set": false,
+      "active": true,
+      "rule": "disable_trio",
+      "decision_bound": "call_time"
+    },
+    "PHX_STAGE3_UNIT_CONVERSION_GATE": {
+      "raw": "",
+      "set": false,
+      "active": false,
+      "rule": "disable_trio_default_off",
+      "decision_bound": "call_time"
+    }
+  },
+  "summary": {
+    "total_pages": 3,
+    "pages_needing_review": 0,
+    "total_entity_encoded_liquid_hits": 0,
+    "pages_hidden_from_navigation": 0,
+    "average_word_count": 2323,
+    "median_readability_grade": 14.729565834923715,
+    "pages_with_endnotes_heading": 3,
+    "pages_with_structured_content_panels": 2,
+    "total_content_enhancement_panels": 5,
+    "total_content_callout_panels": 0,
+    "pages_with_takeaway_panels": 0,
+    "pages_with_three_infographics": 3,
+    "pages_with_overview_images": 1,
+    "pages_with_amazon_book_cards": 1,
+    "total_amazon_book_cards": 4,
+    "untracked_book_cards_suppressed": 0,
+    "pages_with_ebay_listing_cards": 1,
+    "total_ebay_listing_cards": 4,
+    "pages_with_affiliate_search_blocks": 0,
+    "total_affiliate_search_blocks": 0,
+    "average_inline_internal_links_per_page": 2.0,
+    "total_inline_internal_links": 6,
+    "total_internal_link_opportunities": 1,
+    "total_internal_link_unselected_matches": 0,
+    "total_internal_link_duplicate_target_matches": 1,
+    "internal_link_opportunity_utilization": 6.0,
+    "pages_with_internal_link_opportunities": 1,
+    "pages_with_internal_link_opportunities_but_no_inline_links": 0,
+    "average_internal_linked_targets_per_page": 0.33,
+    "pages_hitting_internal_link_page_cap": 0,
+    "pages_hitting_internal_link_paragraph_cap": 0,
+    "pages_with_related_reports_panel": 3,
+    "total_related_report_entries": 9,
+    "total_prompt_leak_hits": 0,
+    "total_mojibake_hits": 0,
+    "total_structured_output_hits": 0,
+    "total_broken_citation_artifact_hits": 0,
+    "total_inline_citation_domain_fallbacks": 0,
+    "total_unresolved_plain_citation_hits": 0,
+    "total_placeholder_citation_hits": 0,
+    "total_malformed_heading_artifact_hits": 0,
+    "total_suspicious_markdown_link_boundary_hits": 0,
+    "total_embed_integrity_hits": 0,
+    "total_doi_destination_whitespace_split_hits": 0,
+    "total_doi_destination_glued_suffix_hits": 0,
+    "total_doi_destination_malformed_token_hits": 0,
+    "total_doi_destinations_skipped": 0,
+    "pages_with_doi_destination_defects": 0,
+    "doi_destinations_checked": 0,
+    "total_selected_youtube_videos": 0,
+    "total_youtube_fallbacks": 0,
+    "pages_with_youtube_fallbacks": 0,
+    "total_duplicate_parent_content_hits": 0
+  },
+  "pages": [
+    {
+      "basename": "Practical_retrieval-augmented_gene_e02363",
+      "title": "How to Build a Trustworthy RAG Search Over Personal Files",
+      "permalink": "/practical-retrieval-augmented-generation/",
+      "word_count": 2572,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "8bf600f4c847896fa9a525245f950a626fffc9246734a9da28d8bee28a09acda",
+      "char_count": 25902,
+      "readability_grade": 13.530629347880488,
+      "line_count": 116,
+      "heading_count": 12,
+      "h2_count": 12,
+      "h3_count": 0,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 18,
+      "url_count": 33,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 3,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 1,
+      "amazon_book_card_count": 0,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 0,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 89,
+      "conclusion_repeats_introduction": false,
+      "conclusion_intro_jaccard": 0.051,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_novel_token_ratio": 0.412,
+      "conclusion_ungrounded": false,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "conflict_unattributed",
+      "source_conflict_signal_count": 1,
+      "source_conflict_unattributed_count": 1,
+      "source_conflict_sentences_below_floor": 40,
+      "source_conflict_conflict_signals_below_floor": 0,
+      "source_labels_outside_conflict_sentences": 0,
+      "markup_spans_removed": 146,
+      "markup_chars_removed": 6013,
+      "source_conflict_uncertainty_marked_count": 0,
+      "source_conflict_uncertainty_hedges_outside_count": 0,
+      "surface_chars_removed": 9766,
+      "doi_destinations_checked": 0,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "commercial_unit_role": "informational",
+      "commercial_unit_count": 0,
+      "commercial_unit_density_per_1k": 0.0,
+      "commercial_word_count": 2572,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 2572
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 30,
+      "internal_link_eligible_match_count": 1,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 1,
+      "internal_linked_target_count": 1,
+      "selected_internal_link_texts": [
+        "hybrid search"
+      ],
+      "selected_internal_link_targets": [
+        "/why-keyword-and-vector-search-beat/"
+      ],
+      "related_report_count": 3,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "commercial_rank_neutrality",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        },
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 1,
+          "withheld_count": 1,
+          "defect_count": 1,
+          "defects": [
+            {
+              "index": 0,
+              "kind": "ebay_marketplace",
+              "reason_code": "cta_not_page_intent"
+            }
+          ]
+        }
+      ],
+      "cta_gate_evaluated_block_count": 1,
+      "cta_suppressed_block_count": 1,
+      "cta_suppression_reason_counts": {
+        "cta_not_page_intent": 1
+      },
+      "cta_suppressed_block_kind_counts": {
+        "ebay_marketplace": 1
+      },
+      "cta_suppressed_block_samples": [
+        {
+          "index": 0,
+          "kind": "ebay_marketplace",
+          "reason_code": "cta_not_page_intent"
+        }
+      ],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 7,
+        "endnote_entry_count": 11,
+        "uncited_endnote_count": 5,
+        "uncited_endnote_ids": [
+          "endnote-3",
+          "endnote-4",
+          "endnote-7",
+          "endnote-10",
+          "endnote-11"
+        ],
+        "body_word_count": 2014,
+        "citations_per_100_body_words": 0.348,
+        "max_consecutive_cited_sentences": 1,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 118,
+        "sentences_cited": 7,
+        "uncited_sentence_count": 111,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash-1214:free mode=thinking+web_search requested_mode=thinking+web_sear",
+          "For the wider context, see [Can Local RAG Keep Your Personal Documents Private]({{ 'private-rag/' | relative_url }}).",
+          "Practical retrieval-augmented generation (RAG) for personal document search is a local-first pipeline that turns your fi"
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 2669,
+        "type_token_ratio": 0.2975,
+        "prose_sentences": 125,
+        "distinct_prose_sentences": 125,
+        "worst_repeated_sentence": "compare them on the things that matter for personal search  metadata filtering   hybrid search   why keyword and vector search beat    relative url   support  b",
+        "worst_repeat_count": 1,
+        "repeated_span_token_share": 0.0154,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    },
+    {
+      "basename": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410",
+      "title": "Why Keyword and Vector Search Beat Embeddings for Personal Files",
+      "permalink": "/why-keyword-and-vector-search-beat/",
+      "word_count": 2125,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "66f3a58548dc48b767dfbe6167660a121e05600ffcc18d4e5c7c52dccd9fd8c2",
+      "char_count": 25695,
+      "readability_grade": 14.729565834923715,
+      "line_count": 83,
+      "heading_count": 5,
+      "h2_count": 5,
+      "h3_count": 0,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 15,
+      "url_count": 47,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 0,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 0,
+      "amazon_book_card_count": 0,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 0,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 54,
+      "conclusion_repeats_introduction": false,
+      "conclusion_intro_jaccard": 0.089,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_novel_token_ratio": 0.5,
+      "conclusion_ungrounded": true,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "no_conflict_signals",
+      "source_conflict_signal_count": 0,
+      "source_conflict_unattributed_count": 0,
+      "source_conflict_sentences_below_floor": 12,
+      "source_conflict_conflict_signals_below_floor": 0,
+      "source_labels_outside_conflict_sentences": 0,
+      "markup_spans_removed": 204,
+      "markup_chars_removed": 8835,
+      "source_conflict_uncertainty_marked_count": 0,
+      "source_conflict_uncertainty_hedges_outside_count": 0,
+      "surface_chars_removed": 13582,
+      "doi_destinations_checked": 0,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "commercial_unit_role": "informational",
+      "commercial_unit_count": 0,
+      "commercial_unit_density_per_1k": 0.0,
+      "commercial_word_count": 2125,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 2125
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 30,
+      "internal_link_eligible_match_count": 0,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 0,
+      "internal_linked_target_count": 0,
+      "selected_internal_link_texts": [],
+      "selected_internal_link_targets": [],
+      "related_report_count": 3,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "commercial_rank_neutrality",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        },
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 1,
+          "withheld_count": 1,
+          "defect_count": 1,
+          "defects": [
+            {
+              "index": 0,
+              "kind": "ebay_marketplace",
+              "reason_code": "cta_not_page_intent"
+            }
+          ]
+        }
+      ],
+      "cta_gate_evaluated_block_count": 1,
+      "cta_suppressed_block_count": 1,
+      "cta_suppression_reason_counts": {
+        "cta_not_page_intent": 1
+      },
+      "cta_suppressed_block_kind_counts": {
+        "ebay_marketplace": 1
+      },
+      "cta_suppressed_block_samples": [
+        {
+          "index": 0,
+          "kind": "ebay_marketplace",
+          "reason_code": "cta_not_page_intent"
+        }
+      ],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 14,
+        "endnote_entry_count": 8,
+        "uncited_endnote_count": 0,
+        "uncited_endnote_ids": [],
+        "body_word_count": 1564,
+        "citations_per_100_body_words": 0.895,
+        "max_consecutive_cited_sentences": 1,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 88,
+        "sentences_cited": 8,
+        "uncited_sentence_count": 80,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash-1214:free mode=thinking+web_search requested_mode=thinking+web_sear",
+          "For the wider context, see [Can Local RAG Keep Your Personal Documents Private]({{ 'private-rag/' | relative_url }}), an",
+          "For a mixed personal archive, hybrid retrieval \u2014 running keyword search and vector search over the same chunks, then mer"
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 2240,
+        "type_token_ratio": 0.2857,
+        "prose_sentences": 100,
+        "distinct_prose_sentences": 96,
+        "worst_repeated_sentence": "several accessible comparison guides are published by search vendors or consultancies  so their descriptions of hybrid retrieval are useful for orientation but ",
+        "worst_repeat_count": 1,
+        "repeated_span_token_share": 0.0187,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    },
+    {
+      "basename": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3",
+      "title": "Can Local RAG Keep Your Personal Documents Private?",
+      "permalink": "/private-rag/",
+      "word_count": 2271,
+      "word_count_source": "joined_page_body_lines_visible_text",
+      "word_count_input_sha256": "8c7b6383815638f5d3a53b89b50b3777edcfa749afc47fa7c5e4b23700751d2a",
+      "char_count": 61573,
+      "readability_grade": 27.77871533923305,
+      "line_count": 75,
+      "heading_count": 7,
+      "h2_count": 7,
+      "h3_count": 0,
+      "endnote_heading_count": 1,
+      "footnote_definition_count": 0,
+      "numbered_endnote_count": 12,
+      "url_count": 79,
+      "youtube_embed_count": 0,
+      "content_enhancement_panel_count": 2,
+      "content_callout_panel_count": 0,
+      "takeaway_panel_count": 0,
+      "infographic_count": 3,
+      "overview_image_count": 0,
+      "amazon_book_card_count": 4,
+      "untracked_book_cards_suppressed": 0,
+      "ebay_listing_card_count": 4,
+      "affiliate_search_block_count": 0,
+      "conclusion_sentence_count": 54,
+      "conclusion_repeats_introduction": false,
+      "conclusion_intro_jaccard": 0.037,
+      "conclusion_synthesis_marked": false,
+      "conclusion_uncertainty_marked": false,
+      "conclusion_novel_token_ratio": 0.623,
+      "conclusion_ungrounded": true,
+      "evidence_table_candidate_regions": 0,
+      "source_conflict_status": "no_conflict_signals",
+      "source_conflict_signal_count": 0,
+      "source_conflict_unattributed_count": 0,
+      "source_conflict_sentences_below_floor": 12,
+      "source_conflict_conflict_signals_below_floor": 0,
+      "source_labels_outside_conflict_sentences": 0,
+      "markup_spans_removed": 405,
+      "markup_chars_removed": 29922,
+      "source_conflict_uncertainty_marked_count": 0,
+      "source_conflict_uncertainty_hedges_outside_count": 0,
+      "surface_chars_removed": 48257,
+      "doi_destinations_checked": 0,
+      "doi_destination_whitespace_split_hit_count": 0,
+      "doi_destination_glued_suffix_hit_count": 0,
+      "doi_destination_malformed_token_hit_count": 0,
+      "skipped_destination_count": 0,
+      "doi_destination_samples": [],
+      "commercial_unit_role": "informational",
+      "commercial_unit_count": 4,
+      "commercial_unit_density_per_1k": 1.761,
+      "commercial_word_count": 2271,
+      "measurement": "measured_clear",
+      "measurement_reason": "",
+      "density_word_count_basis": {
+        "field": "commercial_word_count",
+        "source": "count_visible_words",
+        "raw_word_count": 2271
+      },
+      "density_unit_count_basis": {
+        "field": "commercial_unit_count",
+        "source": "count_commercial_units",
+        "definition": "marked_elements"
+      },
+      "selected_youtube_video_count": 0,
+      "selected_youtube_video_ids": [],
+      "selected_youtube_videos": [],
+      "youtube_fallback_count": 0,
+      "has_related_reports_panel": true,
+      "internal_link_candidate_pool_size": 26,
+      "internal_link_eligible_match_count": 0,
+      "inline_internal_link_count": 2,
+      "internal_link_unselected_match_count": 0,
+      "internal_link_duplicate_target_match_count": 0,
+      "internal_linked_target_count": 0,
+      "selected_internal_link_texts": [],
+      "selected_internal_link_targets": [],
+      "related_report_count": 3,
+      "internal_link_hit_page_cap": false,
+      "internal_link_hit_paragraph_cap": false,
+      "prompt_leak_hit_count": 0,
+      "mojibake_hit_count": 0,
+      "structured_output_hit_count": 0,
+      "broken_citation_artifact_hit_count": 0,
+      "inline_citation_domain_fallback_count": 0,
+      "unresolved_plain_citation_hit_count": 0,
+      "placeholder_citation_hit_count": 0,
+      "malformed_heading_artifact_hit_count": 0,
+      "suspicious_markdown_link_boundary_hit_count": 0,
+      "embed_integrity_hit_count": 0,
+      "entity_encoded_liquid_hit_count": 0,
+      "entity_encoded_liquid_samples": [],
+      "needs_review": false,
+      "hide_from_navigation": false,
+      "issue_samples": [],
+      "gate_evaluation": [
+        {
+          "gate": "commercial_rank_neutrality",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        },
+        {
+          "gate": "cta_relevance",
+          "evaluated_count": 1,
+          "withheld_count": 0,
+          "defect_count": 0,
+          "defects": []
+        }
+      ],
+      "cta_gate_evaluated_block_count": 1,
+      "cta_suppressed_block_count": 0,
+      "cta_suppression_reason_counts": {},
+      "cta_suppressed_block_kind_counts": {},
+      "cta_suppressed_block_samples": [],
+      "citation_balance_schema_version": 1,
+      "citation_balance_mode": "observation_only",
+      "citation_balance_measured_at": "post_prune",
+      "citation_balance_body_form": "anchor-form",
+      "citation_balance_metrics": {
+        "inline_reference_count": 13,
+        "endnote_entry_count": 7,
+        "uncited_endnote_count": 0,
+        "uncited_endnote_ids": [],
+        "body_word_count": 1529,
+        "citations_per_100_body_words": 0.85,
+        "max_consecutive_cited_sentences": 2,
+        "reference_block_boundary": "## Endnotes\n"
+      },
+      "citation_balance_flags": [],
+      "citation_balance_claim_citation_coverage": {
+        "sentences_total": 71,
+        "sentences_cited": 8,
+        "uncited_sentence_count": 63,
+        "uncited_examples": [
+          "<!-- phoenix-provider: api model=deepseek-v4.1-flash-1214:free mode=thinking+web_search requested_mode=thinking+web_sear",
+          "For the wider context, see [Why Keyword and Vector Search Beat Embeddings for Personal Files]({{ 'why-keyword-and-vector",
+          "Running retrieval-augmented generation (RAG) locally is a real privacy improvement, but it is not a privacy guarantee."
+        ]
+      },
+      "citation_balance_grants_authority": false,
+      "content_distinctiveness": {
+        "tokens": 3356,
+        "type_token_ratio": 0.2694,
+        "prose_sentences": 145,
+        "distinct_prose_sentences": 139,
+        "worst_repeated_sentence": "var timezonerules    market   ebay ie   pattern   europe dublin   market   ebay gb   pattern   europe london belfast   market   ebay ca   pattern   america toro",
+        "worst_repeat_count": 1,
+        "repeated_span_token_share": 0.0268,
+        "judged": true,
+        "filler_suspect": false
+      },
+      "content_distinctiveness_armed": false,
+      "content_distinctiveness_state": "not_armed"
+    }
+  ],
+  "permalink_identity": {
+    "checked": 4,
+    "flagged": 2,
+    "samples": [
+      {
+        "permalink": "/practical-retrieval-augmented-generation/",
+        "display_title": "How to Build a Trustworthy RAG Search Over Personal Files",
+        "reasons": [
+          "no_title_token_overlap"
+        ]
+      },
+      {
+        "permalink": "/practical-retrieval-augmented-generation-rag-for-personal/contents/",
+        "display_title": "All Topics",
+        "reasons": [
+          "no_title_token_overlap"
+        ]
+      }
+    ]
+  },
+  "permalink_duplicates": {
+    "checked": 4,
+    "duplicated_permalinks": 0,
+    "samples": []
+  },
+  "brand_coherence": {
+    "schema_version": 2,
+    "generated_at": "2026-12-21T03:09:25",
+    "brand_name": "Personal RAG",
+    "brand_tokens_searched": [
+      "personal",
+      "rag"
+    ],
+    "page_sources_scanned": 5,
+    "page_sources_unread": 0,
+    "page_sources_unread_paths": [],
+    "full_phrase_match_count": 2,
+    "token_match_count": 3,
+    "verdict": "coherent",
+    "warning": false,
+    "brand_config_error": "",
+    "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...-generation/' | relative_url }}\" title=\"personal rag\"> <div class=\"ct-node-thumb\">...\"; pages/Practical_retrieval-augmented_gene_e02363.md: \"...}}\" alt=\"pragmatic build key stages for personal rag\" data-theme-src-dark=\"{{ \"/assets/image...\""
+  },
+  "image_selection_relevance": {
+    "schema_version": 1,
+    "mode": "advisory",
+    "gating": false,
+    "advisory": true,
+    "articles_audited": 4,
+    "poor_choices": 4,
+    "unreadable_rows": 0,
+    "findings": [
+      {
+        "path": "Practical_retrieval-augmented_gene_e02363.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "Practical_retrieval-augmented_gene_e02363_hybrid_personal_search_8aa410.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "Practical_retrieval-augmented_gene_e02363_index.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      },
+      {
+        "path": "Practical_retrieval-augmented_gene_e02363_local_rag_privacy_7743b3.md",
+        "verdict": "no_image_attached",
+        "suspect_seam": "unknown",
+        "evidence": "article carries no image in the manifest"
+      }
+    ],
+    "grants_authority": false
+  },
+  "card_image_legibility": {
+    "strict": true,
+    "measured": 0,
+    "admitted": 0,
+    "rejected": 0,
+    "module_vetoed": 8,
+    "withheld": 0,
+    "shipped_rejected": 0,
+    "reject_rate": 0.0,
+    "reasons": {}
+  },
+  "home_card_cta": {
+    "evaluated": 6,
+    "replaced": 6,
+    "withheld": 0,
+    "reasons": {}
+  },
+  "branding_fallback": {
+    "schema_version": 1,
+    "kind": "stage3_branding_fallback",
+    "advisory": true,
+    "record_count": 1,
+    "records": [
+      {
+        "schema_version": 1,
+        "kind": "stage3_branding_fallback",
+        "reason": "placeholder_replaced_by_site_title",
+        "site_url_host": "",
+        "placeholder_brand": "Branchoria",
+        "resolved_brand": "Personal RAG",
+        "grants_authority": false
+      }
+    ]
+  }
+}

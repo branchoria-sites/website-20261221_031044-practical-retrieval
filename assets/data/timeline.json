@@ -1,0 +1,18 @@
+[
+ {
+  "year": 2023,
+  "date": "2023",
+  "text": "| Query pattern | Example | Retrieval that should lead | |---|---|---| | Exact identifier | “PO 4821 late fee” | Keyword search, with exact-token boost | | --- | --- | --- | | Rare name or acronym | “Acme Ltd termination clause” | Keyword search over chunk text and metadata | | --- | --- | --- | | Date or document type | “March 2023 invoice” | Metadata filter first, then keyword or hybrid | | Para",
+  "markers": [],
+  "page": "/why-keyword-and-vector-search-beat/",
+  "page_title": "Why Keyword and Vector Search Beat Embeddings for Personal Files"
+ },
+ {
+  "year": 2024,
+  "date": "2024",
+  "text": "| Test type | Example question | What it checks | |---|---|---| | Exact identifier | “What does invoice 2024-118 say about late fees?” | Tokenisation of numbers and punctuation | | --- | --- | --- | | Paraphrase | “When can the subscription be cancelled?” | Semantic recall when wording differs | | --- | --- | --- | | Date filter | “What did the landlord write in March 2023?” | Metadata filtering a",
+  "markers": [],
+  "page": "/why-keyword-and-vector-search-beat/",
+  "page_title": "Why Keyword and Vector Search Beat Embeddings for Personal Files"
+ }
+]
